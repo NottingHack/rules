@@ -106,7 +106,7 @@ Internal Communication
 
 The hackspace is run entirely by volunteers - this includes the trustees volunteering their time to coordinate the running of the hackspace. Occasionally it is necessary for a trustee or volunteer to refer to a specific member by their name or username.
 
-* **Legitimate Interest** - We may refer to you by your full name of HMS username in internal communications during organisational processes. This includes, but is not limited to, our grievance and complaints policy.
+* **Legitimate Interest** - We may refer to you by your full name or HMS username in internal communications during organisational processes. This includes, but is not limited to, our grievance and complaints policy.
 
 Snackspace and Donations Payment Data
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

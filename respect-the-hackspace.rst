@@ -3,7 +3,7 @@ Respect the Hackspace
 
 We ask that you respect the Hackspace. Do this by **cleaning up after yourself**, by leaving the area the same, if not cleaner, than you found it, and by being careful not to **damage infrastructure** and by **reporting both damaged/broken tools and infrastructure**.
 
-Please report broken/damaged tools and infrastructure to maintainers@nottinghack.org.uk so repairs can be made.
+Please report broken/damaged tools and infrastructure using the `Broken Tools Form <https://hms.nottinghack.org.uk/redirect/broken-tools>`_, so that repairs can be made.
 
 Nottingham Hackspace **does not** guarantee uptime on **any** of the tools available at the Space.
 
