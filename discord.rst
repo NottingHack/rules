@@ -9,8 +9,6 @@ You can also update your Discord server profile to have a more friendly name ins
 
 All joiners of the Discord, member or not, should follow the `Hackspace Rules <https://rules.nottinghack.org.uk>`_.
 
-|
-
 Additionally, use of the Discord is governed by the Netiquette rules:
 
 * **Rule 1: Remember the Human and adhere to the same standards of behaviour online that you follow in real life.**
@@ -42,8 +40,6 @@ Additionally, use of the Discord is governed by the Netiquette rules:
   Once information is placed on the internet, it may reach a far larger audience than originally intended. Please consider your audience and refrain from posting and disseminating acutely private information.
 
 `(These rules are adapted from the Core Rules of Netiquette) <https://www.educause.edu/ir/library/html/erm/29558.html>`_
-
-|
 
 If you have any suggestions or changes you think would benefit the server (such as additional channels), message the Trustees.
 
